@@ -117,7 +117,4 @@ if ! shopt -oq posix; then
 fi
 
 # Customize
-#export LANG=ja_JP.UTF-8
-#export TERM=xterm-256color
-#export CAKEPHP_ENV=development
 export PS1='\W $ '

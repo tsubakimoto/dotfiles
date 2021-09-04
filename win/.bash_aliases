@@ -40,16 +40,6 @@ function dl() {
 }
 
 ## git
-# function gitprivate() {
-#     git config user.name "tsubakimoto"
-#     git config user.email "tkmbmbr@gmail.com"
-#     git config --list --local
-# }
-# function gitbusiness() {
-#     git config user.name "y-matsumura"
-#     git config user.email "y-matsumura@alterbooth.com"
-#     git config --list --local
-# }
 function gitfetch() {
     git fetch $1 --prune
 }
