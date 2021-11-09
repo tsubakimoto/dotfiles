@@ -32,6 +32,7 @@ alias de='eval $(dm env)'
 ## others
 alias code="/mnt/c/Program\ Files/Microsoft\ VS\ Code/bin/code"
 alias dlvsignore="dl https://github.com/github/gitignore/raw/master/VisualStudio.gitignore && mv VisualStudio.gitignore .gitignore"
+alias azurite="azurite --silent --location ~/.azurite/"
 
 # functions
 ## console
