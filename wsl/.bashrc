@@ -139,3 +139,4 @@ function promps {
     # username@hostname を表示したくないとき
     PS1="${TITLEBAR}${BLUE}\W${GREEN}\$(parse_git_branch)${BLUE}\$${WHITE} "
 }
+promps
