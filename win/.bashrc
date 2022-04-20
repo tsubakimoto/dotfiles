@@ -116,5 +116,26 @@ if ! shopt -oq posix; then
   fi
 fi
 
-# Customize
-export PS1='\W $ '
+# Customize prompt
+function parse_git_branch {
+    git branch --no-color 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ [\1]/'
+}
+function promps {
+    local  BLUE="\[\e[1;34m\]"
+    local  RED="\[\e[1;31m\]"
+    local  GREEN="\[\e[1;32m\]"
+    local  WHITE="\[\e[00m\]"
+    local  GRAY="\[\e[1;37m\]"
+
+    case $TERM in
+        xterm*) TITLEBAR='\[\e]0;\W\007\]';;
+        *)      TITLEBAR="";;
+    esac
+    local BASE="\u@\h"
+
+    # username@hostname を表示したいとき
+    # PS1="${TITLEBAR}${GREEN}${BASE}${WHITE}:${BLUE}\W${GREEN}\$(parse_git_branch)${BLUE}\$${WHITE} "
+
+    # username@hostname を表示したくないとき
+    PS1="${TITLEBAR}${BLUE}\W${GREEN}\$(parse_git_branch)${BLUE}\$${WHITE} "
+}
