@@ -29,8 +29,12 @@
 	co = checkout
 	coc = checkout -b
 	br = branch
+	difff = diff --name-only
 	feo = fetch origin --prune --verbose
+	log1 = log -1 HEAD
+	log2 = log -2 HEAD
+	log3 = log -3 HEAD
+	logn = log --name-status --oneline
+	logo = log --oneline
 	st = status
 	unstage = reset HEAD --
-	last = log -1 HEAD
-	difff = diff --name-only
