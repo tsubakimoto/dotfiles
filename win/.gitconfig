@@ -25,3 +25,12 @@
 [user]
 	name = "Yuta Matsumura"
 	email = tkmbmbr@gmail.com
+[alias]
+	co = checkout
+	coc = checkout -b
+	br = branch
+	feo = fetch origin --prune --verbose
+	st = status
+	unstage = reset HEAD --
+	last = log -1 HEAD
+	difff = diff --name-only
