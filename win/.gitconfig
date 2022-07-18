@@ -29,6 +29,9 @@
 	co = checkout
 	coc = checkout -b
 	br = branch
+	sw = switch
+	create = switch -c
+	delete = branch -d
 	difff = diff --name-only
 	feo = fetch origin --prune --verbose
 	log1 = log -1 HEAD
