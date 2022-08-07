@@ -26,8 +26,11 @@
 	name = "Yuta Matsumura"
 	email = tkmbmbr@gmail.com
 [alias]
+	cl = clone
+	nocl = clone --no-checkout --depth=1
 	co = checkout
 	coc = checkout -b
+	spco = sparse-checkout
 	br = branch
 	sw = switch
 	create = switch -c
