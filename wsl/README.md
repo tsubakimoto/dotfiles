@@ -4,7 +4,7 @@
 ```sh
 cd ~
 sudo apt-get install -y git
-git config --global credential.helper "/mnt/c/Program\ Files/Git/mingw64/libexec/git-core/git-credential-manager-core.exe"
+git config --global credential.helper "/mnt/c/Program\ Files/Git/mingw64/bin/git-credential-manager-core.exe"
 git clone https://github.com/tsubakimoto/dotfiles.git
 chmod +x ~/dotfiles/wsl/install.sh
 ~/dotfiles/wsl/install.sh
