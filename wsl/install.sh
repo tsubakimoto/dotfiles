@@ -9,4 +9,4 @@ cp -f $INSTALL_DIR/.profile $HOME/.profile
 cp -f $INSTALL_DIR/.bash_aliases $HOME/.bash_aliases
 cp -f $INSTALL_DIR/.gitconfig $HOME/.gitconfig
 
-exec $SHELL -l
+#exec $SHELL -l
