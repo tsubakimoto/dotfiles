@@ -1,10 +1,12 @@
 #!/bin/bash
-set -x
+set -xe
 
-cp -f ~/dotfiles/wsl/.bash_profile ~/.bash_profile
-cp -f ~/dotfiles/wsl/.bashrc ~/.bashrc
-cp -f ~/dotfiles/wsl/.profile ~/.profile
-cp -f ~/dotfiles/wsl/.bash_aliases ~/.bash_aliases
-cp -f ~/dotfiles/wsl/.gitconfig ~/.gitconfig
+INSTALL_DIR="$HOME/dotfiles/wsl"
+
+cp -f $INSTALL_DIR/.bash_profile $HOME/.bash_profile
+cp -f $INSTALL_DIR/.bashrc $HOME/.bashrc
+cp -f $INSTALL_DIR/.profile $HOME/.profile
+cp -f $INSTALL_DIR/.bash_aliases $HOME/.bash_aliases
+cp -f $INSTALL_DIR/.gitconfig $HOME/.gitconfig
 
 exec $SHELL -l
