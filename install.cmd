@@ -1,9 +1,11 @@
 @echo off
 
-mklink %USERPROFILE%\.bash_profile .\win\.bash_profile
-mklink %USERPROFILE%\.bashrc .\win\.bashrc
-mklink %USERPROFILE%\.profile .\win\.profile
-mklink %USERPROFILE%\.bash_aliases .\win\.bash_aliases
-mklink %USERPROFILE%\.gitconfig .\win\.gitconfig
-mklink %USERPROFILE%\.wslconfig .\win\.wslconfig
-mklink %USERPROFILE%\.editorconfig .\win\.editorconfig
+set INSTALL_DIR=%USERPROFILE%\dotfiles\win
+
+mklink %USERPROFILE%\.bash_profile %INSTALL_DIR%\.bash_profile
+mklink %USERPROFILE%\.bashrc %INSTALL_DIR%\.bashrc
+mklink %USERPROFILE%\.profile %INSTALL_DIR%\.profile
+mklink %USERPROFILE%\.bash_aliases %INSTALL_DIR%\.bash_aliases
+mklink %USERPROFILE%\.gitconfig %INSTALL_DIR%\.gitconfig
+mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
+mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
