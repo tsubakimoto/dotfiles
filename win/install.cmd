@@ -1,10 +1,10 @@
 @echo off
 
-set DOTFILESDIR=%USERPROFILE%\dotfiles\win
+set INSTALL_DIR=%USERPROFILE%\dotfiles\win
 
-mklink %USERPROFILE%\.bash_profile %DOTFILESDIR%\.bash_profile
-mklink %USERPROFILE%\.bashrc %DOTFILESDIR%\.bashrc
-mklink %USERPROFILE%\.profile %DOTFILESDIR%\.profile
-mklink %USERPROFILE%\.bash_aliases %DOTFILESDIR%\.bash_aliases
-mklink %USERPROFILE%\.gitconfig %DOTFILESDIR%\.gitconfig
-mklink %USERPROFILE%\.wslconfig %DOTFILESDIR%\.wslconfig
+mklink %USERPROFILE%\.bash_profile %INSTALL_DIR%\.bash_profile
+mklink %USERPROFILE%\.bashrc %INSTALL_DIR%\.bashrc
+mklink %USERPROFILE%\.profile %INSTALL_DIR%\.profile
+mklink %USERPROFILE%\.bash_aliases %INSTALL_DIR%\.bash_aliases
+mklink %USERPROFILE%\.gitconfig %INSTALL_DIR%\.gitconfig
+mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
