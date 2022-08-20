@@ -1,13 +1,11 @@
 #!/bin/bash
 set -xe
 
-INSTALL_DIR="$HOME/dotfiles/wsl"
-
-cp -f $INSTALL_DIR/.bash_profile $HOME/.bash_profile
-cp -f $INSTALL_DIR/.bashrc $HOME/.bashrc
-cp -f $INSTALL_DIR/.profile $HOME/.profile
-cp -f $INSTALL_DIR/.bash_aliases $HOME/.bash_aliases
-cp -f $INSTALL_DIR/.gitconfig $HOME/.gitconfig
-cp -f $INSTALL_DIR/.editorconfig $HOME/.editorconfig
+cp -f ./wsl/.bash_profile $HOME/.bash_profile
+cp -f ./wsl/.bashrc $HOME/.bashrc
+cp -f ./wsl/.profile $HOME/.profile
+cp -f ./wsl/.bash_aliases $HOME/.bash_aliases
+cp -f ./wsl/.gitconfig $HOME/.gitconfig
+cp -f ./wsl/.editorconfig $HOME/.editorconfig
 
 #exec $SHELL -l
