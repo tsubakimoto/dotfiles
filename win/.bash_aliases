@@ -30,7 +30,7 @@ alias dc='docker-compose'
 alias de='eval $(dm env)'
 
 ## others
-alias code='"/c/Program Files/Microsoft VS Code/Code.exe"'
+# alias code='"/c/Program Files/Microsoft VS Code/Code.exe"'
 alias dlvsignore="dl https://github.com/github/gitignore/raw/master/VisualStudio.gitignore && mv VisualStudio.gitignore .gitignore"
 
 # functions
