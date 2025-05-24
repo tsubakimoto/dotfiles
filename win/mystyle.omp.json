@@ -39,11 +39,19 @@
           "type": "node"
         },
         {
+          "background": "#00ffff",
+          "foreground": "#000000",
+          "powerline_symbol": "\ue0b0",
+          "style": "powerline",
+          "template": " \ue77f {{ .Full }} ",
+          "type": "dotnet"
+        },
+        {
           "background": "#000000",
           "foreground": "#9ec3f0",
           "powerline_symbol": "\ue0b0",
           "style": "powerline",
-          "template": " \uebd8 {{ .Name }}@{{ .TenantDisplayName }} ",
+          "template": " \uebd8 {{ .Name }} ",
           "type": "az"
         },
         {
