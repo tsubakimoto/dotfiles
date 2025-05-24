@@ -45,6 +45,17 @@
           "style": "powerline",
           "template": " \uebd8 {{ .Name }}@{{ .TenantDisplayName }} ",
           "type": "az"
+        },
+        {
+          "background": "#ff79c6",
+          "foreground": "#f8f8f2",
+          "properties": {
+            "time_format": "15:04"
+          },
+          "style": "diamond",
+          "template": " \ue384 {{ .CurrentDate | date .Format }} ",
+          "trailing_diamond": "\ue0b0",
+          "type": "time"
         }
       ],
       "type": "prompt"
