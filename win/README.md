@@ -8,4 +8,5 @@ mklink %USERPROFILE%\.profile %USERPROFILE%\dotfiles\win\.profile
 mklink %USERPROFILE%\.bash_aliases %USERPROFILE%\dotfiles\win\.bash_aliases
 mklink %USERPROFILE%\.gitconfig %USERPROFILE%\dotfiles\win\.gitconfig
 mklink %USERPROFILE%\.wslconfig %USERPROFILE%\dotfiles\win\.wslconfig
+mklink %USERPROFILE%\.editorconfig %USERPROFILE%\dotfiles\win\.editorconfig
 ```
