@@ -8,7 +8,7 @@
         {
           "foreground": "#fbc02d",
           "properties": {
-            "time_format": "15:04:23"
+            "time_format": "15:04:05"
           },
           "style": "plain",
           "template": "\ue384 {{ .CurrentDate | date .Format }} ",
