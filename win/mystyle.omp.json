@@ -6,19 +6,35 @@
       "alignment": "left",
       "segments": [
         {
-          "background": "#bd93f9",
-          "foreground": "#f8f8f2",
+          "foreground": "#fbc02d",
+          "properties": {
+            "time_format": "15:04:23"
+          },
+          "style": "plain",
+          "template": "\ue384 {{ .CurrentDate | date .Format }} ",
+          "type": "time"
+        },
+        {
+          "foreground": "#aed581",
           "powerline_symbol": "\ue0b0",
           "properties": {
             "style": "folder"
           },
-          "style": "powerline",
-          "template": " {{ .Path }} ",
+          "style": "plain",
+          "template": "\uf07b {{ .Path }} ",
           "type": "path"
         },
         {
-          "background": "#ffb86c",
-          "foreground": "#f8f8f2",
+          "background": "#512bd4",
+          "foreground": "#ffffff",
+          "powerline_symbol": "\ue0b0",
+          "style": "plain",
+          "template": " \udb82\udeae {{ .Full }} ",
+          "type": "dotnet"
+        },
+        {
+          "background": "#bf360c",
+          "foreground": "#ffffff",
           "powerline_symbol": "\ue0b0",
           "properties": {
             "branch_icon": "",
@@ -26,44 +42,17 @@
             "fetch_status": false,
             "fetch_upstream_icon": true
           },
-          "style": "powerline",
-          "template": " \ue725 ({{ .UpstreamIcon }}{{ .HEAD }}{{ if gt .StashCount 0 }} \ueb4b {{ .StashCount }}{{ end }}) ",
+          "style": "plain",
+          "template": " \udb80\udea2 {{ .HEAD }} ",
           "type": "git"
         },
         {
-          "background": "#8be9fd",
-          "foreground": "#f8f8f2",
+          "background": "#303f9f",
+          "foreground": "#ffffff",
           "powerline_symbol": "\ue0b0",
-          "style": "powerline",
-          "template": " \ue718 {{ if .PackageManagerIcon }}{{ .PackageManagerIcon }} {{ end }}{{ .Full }} ",
-          "type": "node"
-        },
-        {
-          "background": "#00ffff",
-          "foreground": "#000000",
-          "powerline_symbol": "\ue0b0",
-          "style": "powerline",
-          "template": " \ue77f {{ .Full }} ",
-          "type": "dotnet"
-        },
-        {
-          "background": "#000000",
-          "foreground": "#9ec3f0",
-          "powerline_symbol": "\ue0b0",
-          "style": "powerline",
+          "style": "plain",
           "template": " \uebd8 {{ .Name }} ",
           "type": "az"
-        },
-        {
-          "background": "#ff79c6",
-          "foreground": "#f8f8f2",
-          "properties": {
-            "time_format": "15:04"
-          },
-          "style": "diamond",
-          "template": " \ue384 {{ .CurrentDate | date .Format }} ",
-          "trailing_diamond": "\ue0b0",
-          "type": "time"
         }
       ],
       "type": "prompt"
