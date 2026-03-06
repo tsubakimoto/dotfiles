@@ -11,5 +11,5 @@ if not exist %INSTALL_DIR%\.wslconfig mklink %USERPROFILE%\.wslconfig %INSTALL_D
 if not exist %INSTALL_DIR%\.editorconfig mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
 
 cd %USERPROFILE%
-if exist .agents rmdir /s /q .agents
-git clone https://github.com/tsubakimoto/skills .agents
+if exist .copilot rmdir /s /q .copilot
+git clone https://github.com/tsubakimoto/skills .copilot
