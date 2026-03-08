@@ -10,6 +10,6 @@ if not exist %INSTALL_DIR%\.gitconfig mklink %USERPROFILE%\.gitconfig %INSTALL_D
 if not exist %INSTALL_DIR%\.wslconfig mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
 if not exist %INSTALL_DIR%\.editorconfig mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
 
-cd %USERPROFILE%
-if exist .copilot rmdir /s /q .copilot
-git clone https://github.com/tsubakimoto/skills .copilot
+cd %USERPROFILE%\.copilot
+if exist skills rmdir /s /q skills
+git clone https://github.com/tsubakimoto/skills skills
