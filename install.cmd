@@ -3,14 +3,14 @@
 set INSTALL_DIR=%USERPROFILE%\dotfiles\win
 set COPILOT_DIR=%USERPROFILE%\.copilot
 
-echo Installing dotfiles to %INSTALL_DIR%...
-if not exist %INSTALL_DIR%\.bash_profile mklink %USERPROFILE%\.bash_profile %INSTALL_DIR%\.bash_profile
-if not exist %INSTALL_DIR%\.bashrc mklink %USERPROFILE%\.bashrc %INSTALL_DIR%\.bashrc
-if not exist %INSTALL_DIR%\.profile mklink %USERPROFILE%\.profile %INSTALL_DIR%\.profile
-if not exist %INSTALL_DIR%\.bash_aliases mklink %USERPROFILE%\.bash_aliases %INSTALL_DIR%\.bash_aliases
-if not exist %INSTALL_DIR%\.gitconfig mklink %USERPROFILE%\.gitconfig %INSTALL_DIR%\.gitconfig
-if not exist %INSTALL_DIR%\.wslconfig mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
-if not exist %INSTALL_DIR%\.editorconfig mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
+echo Installing dotfiles to %USERPROFILE%...
+if not exist %USERPROFILE%\.bash_profile mklink %USERPROFILE%\.bash_profile %INSTALL_DIR%\.bash_profile
+if not exist %USERPROFILE%\.bashrc mklink %USERPROFILE%\.bashrc %INSTALL_DIR%\.bashrc
+if not exist %USERPROFILE%\.profile mklink %USERPROFILE%\.profile %INSTALL_DIR%\.profile
+if not exist %USERPROFILE%\.bash_aliases mklink %USERPROFILE%\.bash_aliases %INSTALL_DIR%\.bash_aliases
+if not exist %USERPROFILE%\.gitconfig mklink %USERPROFILE%\.gitconfig %INSTALL_DIR%\.gitconfig
+if not exist %USERPROFILE%\.wslconfig mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
+if not exist %USERPROFILE%\.editorconfig mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
 
 echo Configuring GitHub Copilot CLI...
 if not exist %COPILOT_DIR% exit /b
