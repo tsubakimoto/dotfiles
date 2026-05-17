@@ -1,7 +1,9 @@
 @echo off
 
 set INSTALL_DIR=%USERPROFILE%\dotfiles\win
+set COPILOT_DIR=%USERPROFILE%\.copilot
 
+echo Installing dotfiles to %INSTALL_DIR%...
 if not exist %INSTALL_DIR%\.bash_profile mklink %USERPROFILE%\.bash_profile %INSTALL_DIR%\.bash_profile
 if not exist %INSTALL_DIR%\.bashrc mklink %USERPROFILE%\.bashrc %INSTALL_DIR%\.bashrc
 if not exist %INSTALL_DIR%\.profile mklink %USERPROFILE%\.profile %INSTALL_DIR%\.profile
@@ -10,6 +12,12 @@ if not exist %INSTALL_DIR%\.gitconfig mklink %USERPROFILE%\.gitconfig %INSTALL_D
 if not exist %INSTALL_DIR%\.wslconfig mklink %USERPROFILE%\.wslconfig %INSTALL_DIR%\.wslconfig
 if not exist %INSTALL_DIR%\.editorconfig mklink %USERPROFILE%\.editorconfig %INSTALL_DIR%\.editorconfig
 
-cd %USERPROFILE%\.copilot
-if exist skills rmdir /s /q skills
-git clone https://github.com/tsubakimoto/skills skills
+echo Configuring GitHub Copilot CLI...
+if not exist %COPILOT_DIR% exit /b
+pwsh %INSTALL_DIR%\copilot\settings.ps1
+
+echo Installing skills...
+if exist %COPILOT_DIR%\skills rmdir /s /q %COPILOT_DIR%\skills
+gh skill install anthropics/skills pptx --agent github-copilot --scope user
+gh skill install anthropics/skills skill-creator --agent github-copilot --scope user
+gh skill install tsubakimoto/skills --agent github-copilot --scope user
