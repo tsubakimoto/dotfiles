@@ -3,75 +3,71 @@
   "console_title_template": "{{.Folder}}{{if .Root}} :: root{{end}} :: {{.Shell}}",
   "blocks": [
     {
+      "type": "prompt",
       "alignment": "left",
       "segments": [
         {
-          "foreground": "#fbc02d",
+          "type": "time",
+          "style": "plain",
+          "foreground": "#ffffff",
+          "background": "#ffe399",
           "properties": {
             "time_format": "15:04:05"
           },
-          "style": "plain",
-          "template": "\ue384 {{ .CurrentDate | date .Format }} ",
-          "type": "time"
+          "template": " \ue384 {{ .CurrentDate | date .Format }} "
         },
         {
-          "foreground": "#aed581",
-          "powerline_symbol": "\ue0b0",
+          "style": "plain",
+          "type": "path",
+          "foreground": "#ffffff",
+          "background": "#b9dcd2",
           "properties": {
             "style": "folder"
           },
-          "style": "plain",
-          "template": "\uf07b {{ .Path }} ",
-          "type": "path"
+          "template": " \uf07b {{ .Path }} "
         },
         {
-          "background": "#512bd4",
-          "foreground": "#ffffff",
-          "powerline_symbol": "\ue0b0",
+          "type": "git",
           "style": "plain",
-          "template": " \udb82\udeae {{ .Full }} ",
-          "type": "dotnet"
-        },
-        {
-          "background": "#bf360c",
           "foreground": "#ffffff",
-          "powerline_symbol": "\ue0b0",
+          "background": "#b9dcd2",
           "properties": {
-            "branch_icon": "",
-            "fetch_stash_count": true,
-            "fetch_status": false,
+            "branch_icon": "\ue725 ",
+            "fetch_status": true,
             "fetch_upstream_icon": true
           },
-          "style": "plain",
-          "template": " \udb80\udea2 {{ .HEAD }} ",
-          "type": "git"
+          "template": "| {{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf0c52 {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }} \uf0c7 {{ .StashCount }}{{ end }} "
         },
         {
-          "background": "#303f9f",
-          "foreground": "#ffffff",
-          "powerline_symbol": "\ue0b0",
+          "type": "az",
           "style": "plain",
-          "template": " \uebd8 {{ .Name }} ",
-          "type": "az"
+          "foreground": "#ffffff",
+          "background": "#8dc8e8",
+          "template": " \uebd8 {{ .Name }} "
+        },
+        {
+          "type": "dotnet",
+          "style": "plain",
+          "foreground": "#ffffff",
+          "background": "#c5b4e3",
+          "template": " \udb82\udeae {{ .Full }} "
         }
-      ],
-      "type": "prompt"
+      ]
     },
     {
+      "type": "rprompt",
       "alignment": "right",
       "segments": [
         {
-          "background": "#f1fa8c",
-          "foreground": "#282a36",
-          "invert_powerline": true,
-          "leading_diamond": "\ue0b2",
+          "type": "aws",
           "style": "diamond",
-          "template": " \ue7ad {{.Profile}}{{if .Region}}@{{.Region}}{{end}}",
+          "leading_diamond": "\ue0b2",
           "trailing_diamond": "\ue0b4",
-          "type": "aws"
+          "foreground": "#282a36",
+          "background": "#f1fa8c",
+          "template": " \ue7ad {{.Profile}}{{if .Region}}@{{.Region}}{{end}}"
         }
-      ],
-      "type": "rprompt"
+      ]
     }
   ],
   "final_space": true,
