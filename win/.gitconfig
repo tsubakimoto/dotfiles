@@ -44,3 +44,5 @@
 	logo = log --oneline
 	st = status
 	unstage = reset HEAD --
+[init]
+	defaultBranch = main
