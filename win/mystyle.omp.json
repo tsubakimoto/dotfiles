@@ -9,7 +9,7 @@
         {
           "type": "time",
           "style": "plain",
-          "foreground": "#ffffff",
+          "foreground": "#000000",
           "background": "#ffe399",
           "properties": {
             "time_format": "15:04:05"
@@ -19,7 +19,7 @@
         {
           "style": "plain",
           "type": "path",
-          "foreground": "#ffffff",
+          "foreground": "#000000",
           "background": "#b9dcd2",
           "properties": {
             "style": "folder"
@@ -29,7 +29,7 @@
         {
           "type": "git",
           "style": "plain",
-          "foreground": "#ffffff",
+          "foreground": "#000000",
           "background": "#b9dcd2",
           "properties": {
             "branch_icon": "\ue725 ",
@@ -41,14 +41,14 @@
         {
           "type": "az",
           "style": "plain",
-          "foreground": "#ffffff",
+          "foreground": "#000000",
           "background": "#8dc8e8",
           "template": " \uebd8 {{ .Name }} "
         },
         {
           "type": "dotnet",
           "style": "plain",
-          "foreground": "#ffffff",
+          "foreground": "#000000",
           "background": "#c5b4e3",
           "template": " \udb82\udeae {{ .Full }} "
         }
