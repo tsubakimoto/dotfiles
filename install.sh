@@ -9,10 +9,4 @@ cp -f ./wsl/.gitconfig $HOME/.gitconfig
 cp -f ./wsl/.editorconfig $HOME/.editorconfig
 cp -f ./wsl/.vimrc $HOME/.vimrc
 
-cd "$HOME/.copilot"
-if [ -d skills ]; then
-  rm -rf skills
-fi
-git clone https://github.com/tsubakimoto/skills skills
-
 exec $SHELL -l
